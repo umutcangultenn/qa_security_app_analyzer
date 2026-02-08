@@ -1,0 +1,15 @@
+{
+    "overall_risk_score": 100,
+    "qa_status": "STABIL",
+    "security_status": "KRİTİK RİSK",
+    "critical_issues": [
+        "[GÜVENLİK] Şifre formu GET metodu kullanıyor - Kritik veri sızıntısını önlemek için formu POST metoduna çevirin. URL loglarında şifreler görünebilir.",
+        "[GÜVENLİK] Potansiyel CSRF Token eksikliği",
+        "[GÜVENLİK] Potansiyel CSRF Token eksikliği"
+    ],
+    "warnings": [
+        "[GÜVENLİK] Şifre alanı tespit edildi",
+        "[BİLGİ] Giriş formu tespit edildi - Rate Limiting gerekliliği"
+    ],
+    "ai_insight": "⚠️ Uygulama yayınlanamaz durumda! Çok sayıda kritik güvenlik açığı tespit edildi. Öncelikle CSRF ve Şifre güvenliği konularına odaklanılmalı."
+}
